@@ -1,27 +1,35 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!--
+    Grafo de navegacion:
+    define el primer destino, los fragmentos disponibles y las acciones entre ellos.
+-->
 <navigation xmlns:android="http://schemas.android.com/apk/res/android"
         xmlns:app="http://schemas.android.com/apk/res-auto"
         xmlns:tools="http://schemas.android.com/tools"
         android:id="@+id/nav_graph"
         app:startDestination="@id/FirstFragment">
 
+    <!-- Destino inicial: crea FirstFragment al abrir la aplicacion. -->
     <fragment
             android:id="@+id/FirstFragment"
             android:name="com.example.practica4.FirstFragment"
             android:label="@string/first_fragment_label"
             tools:layout="@layout/fragment_first">
 
-        <action
+            <!-- Transicion que lleva desde el primer fragmento al segundo. -->
+            <action
                 android:id="@+id/action_FirstFragment_to_SecondFragment"
                 app:destination="@id/SecondFragment" />
     </fragment>
+    <!-- Segundo destino navegable de la aplicacion. -->
     <fragment
             android:id="@+id/SecondFragment"
             android:name="com.example.practica4.SecondFragment"
             android:label="@string/second_fragment_label"
             tools:layout="@layout/fragment_second">
 
-        <action
+            <!-- Transicion que permite volver desde el segundo fragmento al primero. -->
+            <action
                 android:id="@+id/action_SecondFragment_to_FirstFragment"
                 app:destination="@id/FirstFragment" />
     </fragment>

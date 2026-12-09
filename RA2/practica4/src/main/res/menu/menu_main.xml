@@ -2,17 +2,20 @@
         xmlns:app="http://schemas.android.com/apk/res-auto"
         xmlns:tools="http://schemas.android.com/tools"
         tools:context="com.example.practica4.MainActivity">
+    <!-- Elemento desplegable: nunca se muestra directamente como icono. -->
     <item
             android:id="@+id/action_settings"
             android:title="@string/action_settings"
             android:orderInCategory="100"
             app:showAsAction="never" />
 
+    <!-- Accion "Anadir", visible directamente en la barra superior. -->
     <item android:id="@+id/barra_nuevo"
         android:orderInCategory="101"
         android:title="Añadir"
         app:showAsAction="always" />
 
+    <!-- Accion "Editar", visible siempre y representada ademas por un icono. -->
     <item android:id="@+id/barra_editar"
             android:orderInCategory="102"
             android:icon="@drawable/m3_split_button_chevron_avd"

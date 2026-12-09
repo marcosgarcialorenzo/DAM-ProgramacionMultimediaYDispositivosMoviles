@@ -1,4 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!--
+    Contenedor principal:
+    agrupa barra superior, pestanas, navegacion y boton flotante.
+-->
 <androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
         xmlns:app="http://schemas.android.com/apk/res-auto"
         xmlns:tools="http://schemas.android.com/tools"
@@ -8,11 +12,13 @@
         android:fitsSystemWindows="true"
         tools:context=".MainActivity">
 
+        <!-- Contenedor del toolbar para integrarlo correctamente con CoordinatorLayout. -->
         <com.google.android.material.appbar.AppBarLayout
             android:layout_height="wrap_content"
             android:layout_width="match_parent"
             android:fitsSystemWindows="true">
 
+        <!-- Barra superior personalizada que sera configurada desde MainActivity. -->
         <com.google.android.material.appbar.MaterialToolbar
                 android:id="@+id/toolbar"
                 android:layout_width="match_parent"
@@ -20,6 +26,7 @@
 
     </com.google.android.material.appbar.AppBarLayout>
 
+    <!-- Dos pestanas creadas adicionalmente desde MainActivity. -->
     <com.google.android.material.tabs.TabLayout
             android:id="@+id/tabs"
             android:layout_width="match_parent"
@@ -27,8 +34,10 @@
             app:tabMode="fixed"
             app:tabGravity="fill" />
 
+    <!-- Incluye el contenedor donde se mostraran los fragmentos navegables. -->
     <include layout="@layout/content_main" />
 
+    <!-- Boton flotante colocado en la esquina inferior derecha. -->
     <com.google.android.material.floatingactionbutton.FloatingActionButton
             android:id="@+id/fab"
             android:layout_width="wrap_content"

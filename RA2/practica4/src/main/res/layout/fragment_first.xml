@@ -1,4 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!--
+    Vista desplazable del primer fragmento:
+    contiene un boton para avanzar y un texto largo.
+-->
 <androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
         xmlns:app="http://schemas.android.com/apk/res-auto"
         xmlns:tools="http://schemas.android.com/tools"
@@ -11,7 +15,8 @@
             android:layout_height="match_parent"
             android:padding="16dp">
 
-        <Button
+            <!-- Boton que FirstFragment conecta con la accion de navegar al segundo fragmento. -->
+            <Button
                 android:id="@+id/button_first"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
@@ -21,6 +26,7 @@
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintTop_toTopOf="parent" />
 
+        <!-- Texto inferior obtenido desde el recurso string lorem_ipsum. -->
         <TextView
                 android:id="@+id/textview_first"
                 android:layout_width="wrap_content"

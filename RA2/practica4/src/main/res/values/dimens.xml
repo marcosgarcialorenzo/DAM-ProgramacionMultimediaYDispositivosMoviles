@@ -1,3 +1,4 @@
 <resources>
+    <!-- Margen reutilizable del boton flotante en esta pantalla. -->
     <dimen name="fab_margin">16dp</dimen>
 </resources>
