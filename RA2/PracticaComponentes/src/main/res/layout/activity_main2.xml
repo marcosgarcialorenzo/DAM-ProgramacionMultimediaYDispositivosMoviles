@@ -1,4 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!--
+    Pantalla de feedback con campos de texto y varios tipos de controles.
+    La orientacion vertical coloca todos los elementos uno debajo de otro.
+-->
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
@@ -6,7 +10,7 @@
         android:gravity="center_vertical"
         android:padding="16dp">
 
-    <!-- 1. TextView + 3 EditText -->
+    <!-- 1. Datos personales: TextView + tres EditText. -->
     <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -14,6 +18,7 @@
             android:textSize="24sp"
             android:textStyle="bold" />
 
+    <!-- EditText permite escribir texto y textPersonName adapta el teclado al nombre. -->
     <EditText
             android:id="@+id/etNombre"
             android:layout_width="match_parent"
@@ -21,6 +26,7 @@
             android:hint="Nombre"
             android:inputType="textPersonName" />
 
+    <!-- inputType=textEmailAddress proporciona el teclado y formato apropiados para un email. -->
     <EditText
             android:id="@+id/etEmail"
             android:layout_width="match_parent"
@@ -28,6 +34,7 @@
             android:hint="Email"
             android:inputType="textEmailAddress" />
 
+    <!-- inputType=number permite introducir solamente datos numericos. -->
     <EditText
             android:id="@+id/etEdad"
             android:layout_width="match_parent"
@@ -35,7 +42,7 @@
             android:hint="Edad"
             android:inputType="number" />
 
-    <!-- 2. TextView + 3 CheckBox -->
+    <!-- 2. Franja horaria: TextView + tres CheckBox independientes. -->
     <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -60,7 +67,7 @@
             android:layout_height="wrap_content"
             android:text="Noches" />
 
-    <!-- 3. TextView + RadioGroup con 2 RadioButton -->
+    <!-- 3. Genero: RadioGroup permite que solo pueda quedar marcado un RadioButton. -->
     <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -86,7 +93,7 @@
                 android:text="Mujer" />
     </RadioGroup>
 
-    <!-- 4. TextView + Switch -->
+    <!-- 4. Switch: representa una opcion binaria activada o desactivada. -->
     <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -98,7 +105,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content" />
 
-    <!-- 5. TextView + RatingBar -->
+    <!-- 5. RatingBar: permite seleccionar una puntuacion de una a cinco estrellas. -->
     <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -112,7 +119,7 @@
             android:numStars="5"
             android:stepSize="1" />
 
-    <!-- 6. TextView + SeekBar -->
+    <!-- 6. SeekBar: representa un valor gradual entre 0 y 100. -->
     <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -125,7 +132,7 @@
             android:layout_height="wrap_content"
             android:max="100" />
 
-    <!-- 7. Botón volver -->
+    <!-- 7. Boton volver: MainActivity2 abre de nuevo la pantalla principal. -->
     <Button
             android:id="@+id/btnVolver"
             android:layout_width="match_parent"
