@@ -1,4 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!--
+    Pantalla inicial:
+    combina un titulo animado con un boton que abre la calculadora.
+-->
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
@@ -6,6 +10,7 @@
         android:gravity="center_vertical"
         android:padding="16dp">
 
+    <!-- Se mostrara en movimiento mediante miAnimacion en MainActivity. -->
     <TextView
             android:id="@+id/tvGameOver"
             android:layout_width="wrap_content"
@@ -15,6 +20,7 @@
             android:textStyle="bold"
             android:textColor="#000000" />
 
+    <!-- Abre MainActivity2, donde se encuentra la interfaz de calculadora. -->
     <Button
             android:id="@+id/btnFeedback"
             android:layout_width="match_parent"

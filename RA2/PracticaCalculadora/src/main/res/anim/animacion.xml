@@ -1,4 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!--
+    Traslacion horizontal:
+    el texto comienza fuera por la derecha y termina fuera por la izquierda.
+-->
 <translate xmlns:android="http://schemas.android.com/apk/res/android"
         android:interpolator="@android:anim/accelerate_interpolator"
         android:fromXDelta="100%p" 

@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!--
+    Menu reutilizado por la barra superior y por el menu contextual:
+    incluye borrado y un submenu de memoria.
+-->
 <menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Borra la pantalla al seleccionar esta opcion. -->
     <item android:title="Clear" android:id="@+id/menu1" />
+    <!-- Agrupa las operaciones relacionadas con la memoria. -->
     <item android:title="Memoria" android:id="@+id/menu2" >
         <menu>
             <item android:id="@+id/menu2_1" android:title="Memoria_+"/>

@@ -17,19 +17,26 @@ import androidx.core.view.WindowInsetsCompat;
 
 public class MainActivity2 extends AppCompatActivity {
 
+    // Variables usadas por las operaciones basicas y por la memoria.
     int num1 = 0;
     int num2 = 0;
     int memoria = 0;
+    // Zona donde se muestran los numeros introducidos y el resultado.
     TextView tvPantalla;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+        // Permite que la interfaz ocupe los bordes de la pantalla.
         WindowCompat.enableEdgeToEdge(getWindow());
         setContentView(R.layout.activity_main2);
+        // Obtiene la pantalla y registra el menu contextual al mantenerla pulsada.
         tvPantalla = findViewById(R.id.tvPantalla);
         registerForContextMenu(tvPantalla);
+        // La calculadora comienza mostrando cero.
         tvPantalla.setText(String.valueOf(memoria));
+
+        // Cada boton de numero sustituye el cero inicial o añade su cifra a la pantalla.
         Button btn0 = findViewById(R.id.btn0);
         btn0.setOnClickListener(v -> tvPantalla.setText(tvPantalla.getText().toString().equals("0")
                 ? "0" : tvPantalla.getText().toString() + "0"));
@@ -68,12 +75,15 @@ public class MainActivity2 extends AppCompatActivity {
         Button btn9 = findViewById(R.id.btn9);
         btn9.setOnClickListener(v -> tvPantalla.setText(tvPantalla.getText().toString().equals("0")
                 ? "9" : tvPantalla.getText().toString() + "9"));
+        // C borra la pantalla.
         Button btnC = findViewById(R.id.btnC);
         btnC.setOnClickListener(v -> tvPantalla.setText("0"));
+        // Los botones de operacion solo añaden el signo a la expresion mostrada.
         Button btnMas = findViewById(R.id.btnMas);
         btnMas.setOnClickListener(v -> tvPantalla.setText(tvPantalla.getText().toString() + "+"));
         Button btnMenos = findViewById(R.id.btnMenos);
         btnMenos.setOnClickListener(v -> tvPantalla.setText(tvPantalla.getText().toString() + "-"));
+        // El igual separa la expresion, convierte los numeros y calcula el resultado.
         Button btnIgual = findViewById(R.id.btnIgual);
         btnIgual.setOnClickListener(v -> {
             String expresion = tvPantalla.getText().toString();
@@ -89,6 +99,7 @@ public class MainActivity2 extends AppCompatActivity {
                 tvPantalla.setText(String.valueOf(num1 - num2));
             }
         });
+        // Ajusta el layout para evitar que los controles queden bajo las barras del sistema.
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
             Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
@@ -100,6 +111,7 @@ public class MainActivity2 extends AppCompatActivity {
     @Override
     public void onCreateContextMenu(ContextMenu menu, View v, ContextMenu.ContextMenuInfo menuInfo) {
         super.onCreateContextMenu(menu, v, menuInfo);
+        // Inflar crea las opciones mostradas al mantener pulsada la pantalla.
         MenuInflater inflater = getMenuInflater();
         inflater.inflate(R.menu.opcionesmenu, menu);
 
@@ -107,12 +119,14 @@ public class MainActivity2 extends AppCompatActivity {
 
     @Override
     public boolean onCreateOptionsMenu(Menu menu) {
+        // Anade opcionesmenu.xml a la barra superior de la actividad.
         getMenuInflater().inflate(R.menu.opcionesmenu, menu);
         return true;
     }
 
     @Override
     public boolean onOptionsItemSelected(MenuItem item) {
+        // Selecciona la accion segun el id del elemento pulsado.
         String msj = "";
         int aux = 0;
         int itemId = item.getItemId();
