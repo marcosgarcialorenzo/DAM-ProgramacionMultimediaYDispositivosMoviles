@@ -24,8 +24,8 @@ dependencyResolutionManagement {
 
 rootProject.name = "DAM-ProgramacionMultimediaYDispositivosMoviles"
 include(":app")
-include(":RA2:practica1")
+include(":RA2:PracticaComponentes")
 include(":RA2:practica2")
 include(":RA2:PracticaCalculadora")
 include(":RA2:practica4")
-include(":RA2:practicamenulateral")
+include(":RA2:practicaMenuLateral")
