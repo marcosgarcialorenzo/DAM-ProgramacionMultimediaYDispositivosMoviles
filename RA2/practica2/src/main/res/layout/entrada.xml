@@ -1,9 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!--
+    Plantilla visual reutilizada para representar cada fila:
+    imagen, selector circular y informacion textual.
+-->
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:orientation="horizontal">
 
+    <!-- Imagen de la fila. fitXY ajusta la imagen al espacio disponible. -->
     <ImageView
         android:id="@+id/imagen"
         android:layout_width="110dp"
@@ -11,11 +16,13 @@
         android:scaleType="fitXY"
         android:src="@mipmap/ic_launcher" />
 
+    <!-- Contenedor estrecho que incluye el RadioButton. -->
     <LinearLayout
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:orientation="vertical">
 
+        <!-- Al pulsarlo, MainActivity desmarcara el radio anterior y mostrara esta descripcion. -->
         <RadioButton
             android:id="@+id/boton"
             android:layout_width="wrap_content"
@@ -23,12 +30,14 @@
             android:layout_height="wrap_content" />
     </LinearLayout>
 
+    <!-- Este bloque ocupa todo el espacio horizontal restante. -->
     <LinearLayout
         android:layout_width="0dp"
         android:layout_height="wrap_content"
         android:layout_weight="1"
         android:orientation="vertical">
 
+        <!-- Titulo de la version de Android. -->
         <TextView
             android:id="@+id/texto_titulo"
             android:layout_width="match_parent"
@@ -36,6 +45,7 @@
             android:gravity="center"
             android:textStyle="bold" />
 
+        <!-- Descripcion de la version de Android. -->
         <TextView
             android:id="@+id/texto_datos"
             android:layout_width="match_parent"
